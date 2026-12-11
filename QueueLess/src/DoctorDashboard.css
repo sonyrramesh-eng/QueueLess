@@ -1,0 +1,837 @@
+
+.dd-layout {
+  min-height: 100vh;
+  display: flex;
+  background: #f3f7fa;
+  color: #102b3f;
+  font-family: "Segoe UI", sans-serif;
+  text-align: left;
+}
+
+.dd-layout * {
+  box-sizing: border-box;
+}
+
+.dd-layout button,
+.dd-layout input,
+.dd-layout select {
+  font-family: inherit;
+}
+
+.dd-layout button {
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.dd-layout button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.dd-sidebar {
+  width: 260px;
+  min-height: 100vh;
+  flex-shrink: 0;
+  background: #102b3f;
+  color: white;
+  padding: 26px 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+.dd-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.dd-logo {
+  width: 47px;
+  height: 47px;
+  border-radius: 14px;
+  background: #087f8c;
+  color: white;
+  display: grid;
+  place-items: center;
+}
+
+.dd-brand h2 {
+  margin: 0;
+  color: white;
+  font-size: 24px;
+}
+
+.dd-brand small {
+  color: #a5c6cf;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.dd-sidebar-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #ffffff0d;
+  border: 1px solid #ffffff15;
+  padding: 15px 10px;
+  border-radius: 12px;
+  margin-bottom: 35px;
+}
+
+.dd-sidebar-avatar {
+  background: #ffffff15;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.dd-sidebar-profile strong {
+  display: block;
+  color: white;
+  font-size: 13px;
+}
+
+.dd-sidebar-profile small {
+  display: block;
+  color: #a5c6cf;
+  font-size: 11px;
+  margin-top: 5px;
+}
+
+.dd-nav-label {
+  color: #91aebc;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin: 0 12px 15px;
+}
+
+.dd-sidebar nav button,
+.dd-logout {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: none;
+  border-radius: 9px;
+  padding: 15px 12px;
+  margin-bottom: 7px;
+  background: transparent;
+  color: #c9dce5;
+  font-size: 13px;
+  text-align: left;
+}
+
+.dd-sidebar nav button:hover {
+  background: #ffffff12;
+}
+
+.dd-sidebar nav button.active {
+  background: #087f8c;
+  color: white;
+}
+
+.dd-logout {
+  margin-top: auto;
+  background: #ffffff0d;
+  color: #fda4af;
+}
+
+.dd-main {
+  flex: 1;
+  min-width: 0;
+  padding: 30px;
+}
+
+.dd-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.dd-header h1 {
+  font-size: 32px;
+  color: #102b3f;
+  margin: 8px 0;
+}
+
+.dd-header p {
+  color: #64748b;
+  margin: 0;
+}
+
+.dd-eyebrow {
+  color: #087f8c !important;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+}
+
+.dd-header-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.dd-outline {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1px solid #dbe4eb;
+  background: white;
+  color: #334155;
+  padding: 11px 15px;
+  border-radius: 9px;
+}
+
+.dd-outline:hover {
+  border-color: #087f8c;
+  color: #087f8c;
+}
+
+.dd-department {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  background: #e4f4f1;
+  color: #087f8c;
+  padding: 17px 20px;
+  border-radius: 12px;
+  margin-bottom: 24px;
+}
+
+.dd-department span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: #426b70;
+}
+
+.dd-live {
+  margin-left: auto;
+}
+
+.dd-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background: currentColor;
+  border-radius: 50%;
+}
+
+.dd-panel {
+  background: white;
+  border: 1px solid #e0e8ed;
+  border-radius: 15px;
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 15px #102b3f05;
+}
+
+.dd-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  color: #087f8c;
+  margin-bottom: 20px;
+}
+
+.dd-section-heading h2 {
+  color: #102b3f;
+  font-size: 19px;
+  margin: 0 0 6px;
+}
+
+.dd-section-heading p {
+  color: #64748b;
+  font-size: 13px;
+  margin: 0;
+}
+
+.dd-availability-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 13px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.dd-availability-badge.available {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.dd-availability-badge.consulting {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.dd-availability-badge.not-available {
+  background: #fff3df;
+  color: #b45309;
+}
+
+.dd-availability-badge.on-leave {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.dd-availability-options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.dd-availability-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+  background: #fff;
+  color: #334155;
+  border: 1px solid #e0e8ed;
+  border-radius: 12px;
+  padding: 16px 12px;
+}
+
+.dd-availability-option strong {
+  display: block;
+  font-size: 13px;
+}
+
+.dd-availability-option small {
+  display: block;
+  font-size: 11px;
+  color: #64748b;
+  margin-top: 5px;
+}
+
+.dd-availability-option svg {
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+.dd-option-dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.dd-availability-option.green .dd-option-dot {
+  background: #16a34a;
+}
+
+.dd-availability-option.orange .dd-option-dot {
+  background: #d97706;
+}
+
+.dd-availability-option.red .dd-option-dot {
+  background: #dc2626;
+}
+
+.dd-availability-option.green.selected {
+  background: #f0fdf4;
+  border-color: #86efac;
+  color: #15803d;
+}
+
+.dd-availability-option.orange.selected {
+  background: #fffbeb;
+  border-color: #fcd34d;
+  color: #b45309;
+}
+
+.dd-availability-option.red.selected {
+  background: #fef2f2;
+  border-color: #fca5a5;
+  color: #b91c1c;
+}
+
+.dd-info-text {
+  color: #64748b;
+  font-size: 12px;
+  margin: 15px 0 0;
+}
+
+.dd-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.dd-stat {
+  background: white;
+  padding: 20px;
+  border: 1px solid #e0e8ed;
+  border-radius: 14px;
+}
+
+.dd-stat-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+}
+
+.dd-stat-icon.purple {
+  background: #ede9fe;
+  color: #7c3aed;
+}
+
+.dd-stat-icon.orange {
+  background: #fff3df;
+  color: #d97706;
+}
+
+.dd-stat-icon.blue {
+  background: #e0f2fe;
+  color: #0284c7;
+}
+
+.dd-stat-icon.green {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.dd-stat p {
+  font-size: 13px;
+  color: #64748b;
+  margin: 15px 0 6px;
+}
+
+.dd-stat h2 {
+  font-size: 32px;
+  color: #102b3f;
+  margin: 0;
+}
+
+.dd-consultation-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.dd-consultation-grid .dd-panel {
+  margin-bottom: 0;
+}
+
+.dd-current {
+  background: linear-gradient(
+    135deg,
+    #102b3f,
+    #145c68
+  );
+  color: white;
+  padding: 26px;
+  border-radius: 15px;
+}
+
+.dd-current-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #b1d8dc;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+}
+
+.dd-current h2 {
+  font-size: 40px;
+  color: white;
+  margin: 18px 0 8px;
+}
+
+.dd-current h3 {
+  color: white;
+  font-size: 20px;
+  margin: 8px 0;
+}
+
+.dd-current p {
+  color: #c1dce3;
+  font-size: 14px;
+}
+
+.dd-live-label {
+  display: inline-block;
+  background: #ffffff15;
+  color: #a7f3d0;
+  padding: 6px 11px;
+  border-radius: 20px;
+  margin-top: 18px;
+  font-size: 12px;
+}
+
+.dd-no-consultation {
+  text-align: center;
+  padding: 35px 12px;
+}
+
+.dd-no-consultation svg {
+  color: #9ed8d7;
+  margin-bottom: 10px;
+}
+
+.dd-next-token {
+  color: #087f8c !important;
+  font-size: 38px;
+  margin: 18px 0 8px;
+}
+
+.dd-next h3 {
+  color: #102b3f;
+}
+
+.dd-next p {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.dd-empty-next {
+  text-align: center;
+  color: #94a3b8;
+  padding: 25px 10px;
+}
+
+.dd-primary,
+.dd-complete,
+.dd-recall {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  margin-top: 20px;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.dd-primary {
+  background: #087f8c;
+  color: white;
+}
+
+.dd-primary:hover:not(:disabled) {
+  background: #06636d;
+}
+
+.dd-complete {
+  background: white;
+  color: #087f8c;
+}
+
+.dd-recall {
+  background: #ffffff15;
+  border: 1px solid #ffffff30;
+  color: white;
+  margin-top: 12px;
+}
+
+.dd-hint {
+  text-align: center;
+  font-size: 12px !important;
+}
+
+.dd-filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.dd-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #dbe4eb;
+  border-radius: 9px;
+  color: #94a3b8;
+  padding: 0 13px;
+  flex: 1;
+}
+
+.dd-search input {
+  background: white;
+  color: #334155;
+  width: 100%;
+  border: none;
+  outline: none;
+  padding: 12px 0;
+  font-size: 13px;
+}
+
+.dd-filters select {
+  background: white;
+  color: #334155;
+  border: 1px solid #dbe4eb;
+  padding: 10px 14px;
+  border-radius: 9px;
+}
+
+.dd-table-wrap {
+  overflow-x: auto;
+}
+
+.dd-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  min-width: 600px;
+}
+
+.dd-table th {
+  background: #f1f5f9;
+  color: #64748b;
+  padding: 14px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.dd-table td {
+  padding: 15px 14px;
+  color: #334155;
+  font-size: 13px;
+  border-bottom: 1px solid #e8eef2;
+}
+
+.dd-table tr:hover td {
+  background: #f8fafc;
+}
+
+.dd-token {
+  color: #087f8c;
+  font-weight: 700;
+}
+
+.dd-patient-name {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 550;
+}
+
+.dd-avatar {
+  width: 33px;
+  height: 33px;
+  background: #e4f4f1;
+  color: #087f8c;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.dd-status {
+  display: inline-block;
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.dd-status.waiting {
+  background: #fff3df;
+  color: #b45309;
+}
+
+.dd-status.serving {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.dd-status.completed {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.dd-status.cancelled {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.dd-empty {
+  padding: 40px 15px;
+  text-align: center;
+  color: #94a3b8;
+}
+
+.dd-empty h3 {
+  color: #475569;
+  font-size: 16px;
+}
+
+.dd-empty p {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.dd-error,
+.dd-success {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 18px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  font-size: 13px;
+}
+
+.dd-error {
+  background: #fff1f2;
+  color: #be123c;
+  border: 1px solid #fecdd3;
+}
+
+.dd-success {
+  background: #dcfce7;
+  color: #15803d;
+  border: 1px solid #bbf7d0;
+}
+
+.dd-notice {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  color: #92400e;
+  padding: 17px;
+  border-radius: 12px;
+  margin-bottom: 24px;
+  font-size: 13px;
+}
+
+.dd-notice p {
+  margin: 5px 0 0;
+}
+
+.dd-notice button {
+  margin-left: auto;
+  background: white;
+  border: 1px solid #fcd34d;
+  border-radius: 8px;
+  padding: 10px;
+  color: #92400e;
+  white-space: nowrap;
+}
+
+.dd-profile-icon {
+  width: 85px;
+  height: 85px;
+  background: #e4f4f1;
+  color: #087f8c;
+  border-radius: 22px;
+  display: grid;
+  place-items: center;
+}
+
+.dd-profile h2 {
+  color: #102b3f;
+}
+
+.dd-profile-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.dd-profile-grid > div {
+  background: #f8fafc;
+  border: 1px solid #e0e8ed;
+  padding: 17px;
+  border-radius: 10px;
+}
+
+.dd-profile-grid small {
+  display: block;
+  color: #64748b;
+  margin-bottom: 7px;
+}
+
+.dd-profile-grid strong {
+  color: #102b3f;
+  font-size: 14px;
+}
+
+.dd-footer {
+  color: #94a3b8;
+  font-size: 12px;
+  text-align: center;
+  padding: 15px;
+}
+
+@media (max-width: 1100px) {
+  .dd-sidebar {
+    width: 220px;
+  }
+
+  .dd-main {
+    padding: 20px;
+  }
+
+  .dd-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .dd-availability-options {
+    grid-template-columns: 1fr;
+  }
+
+  .dd-consultation-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .dd-layout {
+    flex-direction: column;
+  }
+
+  .dd-sidebar {
+    width: 100%;
+    min-height: auto;
+  }
+
+  .dd-main {
+    padding: 15px;
+  }
+
+  .dd-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .dd-profile-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dd-filters,
+  .dd-notice {
+    flex-wrap: wrap;
+  }
+
+  .dd-live {
+    margin-left: 0;
+  }
+}
