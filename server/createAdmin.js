@@ -9,39 +9,62 @@ async function createAdmin() {
   try {
     const password = process.env.ADMIN_PASSWORD;
 
-    if (!password || password.length < 12 ||
-        Buffer.byteLength(password, "utf8") > 72) {
+    if (
+      !password ||
+      password.length < 12 ||
+      Buffer.byteLength(password, "utf8") > 72
+    ) {
       throw new Error(
-        "Set ADMIN_PASSWORD to a strong password of at least 12 characters"
+        "ADMIN_PASSWORD must be at least 12 characters"
       );
     }
 
-    await mongoose.connect(process.env.MONGO_URI);
+    await mongoose.connect(process.env.MONGO_URI, {
+  dbName: "QueueLess",
+});
 
-    console.log("MongoDB connected successfully");
+    console.log("Database:", mongoose.connection.name);
+    console.log("Host:", mongoose.connection.host);
 
-    const email = "nireekshanireebs21@gmail.com";
-
-    const existingAdmin = await User.findOne({ email });
-
-    if (existingAdmin) {
-      console.log("An account with this email already exists");
-      return;
-    }
+    const email = "sonyrramesh@gmail.com";
 
     const hashedPassword = await bcrypt.hash(password, 12);
 
-    await User.create({
-      name: "Hospital Administrator",
-      email,
-      phone: "0000000000",
-      password: hashedPassword,
-      role: "admin",
-    });
+    const admin = await User.findOneAndUpdate(
+      { email },
+      {
+        $set: {
+          name: "Sony R",
+          email,
+          phone: "0000000000",
+          password: hashedPassword,
+          role: "admin",
+          doctorId: null,
+          isActive: true,
+        },
+      },
+      {
+        returnDocument: "after",
+        upsert: true,
+        runValidators: true,
+        setDefaultsOnInsert: true,
+      }
+    );
 
-    console.log("Hospital admin created successfully!");
-    console.log("Email:", email);
-    console.log("Role: admin");
+    console.log("\nAdmin account created/updated successfully.");
+    console.log("Email:", admin.email);
+    console.log("Role:", admin.role);
+
+    // VERIFY ACCOUNT DIRECTLY FROM ATLAS
+
+    const check = await User.findOne({
+      email: "sonyrramesh@gmail.com",
+    })
+      .select("name email role isActive")
+      .lean();
+
+    console.log("\nDatabase verification:");
+    console.log(check);
 
   } catch (error) {
     console.error("Error:", error.message);
